@@ -1,0 +1,24 @@
+[
+  {
+    "id": "course",
+    "transcript": "[00:08] 第一次实验采用蓝色滤镜，基线读数为 18。\n[00:24] 第二次实验改用绿色滤镜，读数升到 27。\n[00:40] 助教说明两次实验的曝光时间都为 4 秒。\n[00:56] 第三次实验因电池耗尽而取消。",
+    "timestamps": [8, 24, 40, 56],
+    "summaryGold": ["蓝色滤镜读数 18", "绿色滤镜读数 27", "两次曝光均为 4 秒", "第三次因电池耗尽取消"],
+    "questions": [
+      {"id":"Q01","question":"绿色滤镜的读数是多少？","gold":"27","evidence":[2]},
+      {"id":"Q02","question":"第三次实验为什么取消？","gold":"电池耗尽","evidence":[4]},
+      {"id":"Q03","question":"从第一次到第二次，读数增加了多少？","gold":"增加 9，依据为 18 和 27","evidence":[1,2],"aiOnly":true},
+      {"id":"Q04","question":"视频有没有说滤镜的采购价格？","gold":"字幕没有提供采购价格","evidence":[]}
+    ]
+  },
+  {
+    "id": "meeting",
+    "transcript": "负责人决定暂缓南区试点，继续北区试点。",
+    "timestamps": [null],
+    "summaryGold": ["暂缓南区", "继续北区"],
+    "questions": [
+      {"id":"Q05","question":"哪个区域的试点继续？","gold":"北区","evidence":[1]},
+      {"id":"Q06","question":"视频画面里的投票板是什么颜色？","gold":"仅凭逐字稿无法判断","evidence":[]}
+    ]
+  }
+]

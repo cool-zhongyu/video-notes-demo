@@ -1,0 +1,22 @@
+{
+  "name": "video-notes-demo",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "setup:media": "node scripts/setup-media.mjs",
+    "setup:go": "node scripts/setup-go.mjs",
+    "api": "node scripts/go.mjs run",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "web": "pnpm --filter @video-notes/web dev",
+    "build:web": "pnpm --filter @video-notes/web build",
+    "preview:web": "pnpm --filter @video-notes/web preview",
+    "build": "node scripts/go.mjs build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "node scripts/go.mjs test"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "5.3.0"
+  }
+}

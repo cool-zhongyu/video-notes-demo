@@ -1,0 +1,23 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*cookies*.txt
+
+# Dependencies and build output
+node_modules/
+.pnpm-store/
+.tools/
+dist/
+*.tsbuildinfo
+apps/api-go/bin/
+apps/api-go/videonotes
+apps/api-go/videonotes.exe
+
+# Runtime data
+data/
+*.log
